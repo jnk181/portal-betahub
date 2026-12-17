@@ -1,0 +1,114 @@
+{
+    "lists": {
+        "portal1betamods": {
+            "title": "Portal 1 Beta mods",
+            "items": [
+                "portal-project-beta",
+                "portal-project-beta-plus",
+                "portal-novus-initium",
+                "portal-prospekt",
+                "portal-quanta",
+                "portal-caverns"
+            ]
+        },
+        "portal2betamods": {
+            "title": "Portal 2 Beta mods",
+            "items": [
+                "portal2-project2009"
+            ]
+        }
+    },
+    "games": {
+        "portal-project-beta": {
+            "title": "Portal: Project-Beta",
+            "creator": "ReepBlue",
+            "releaseDate": "2017-07-11",
+            "shortDescription": "Portal 1 as it was in Late 2006",
+            "capsule": "img/logos/pb_image.jpg",
+            "description": "Using Valve assets from the video game Portal made in 2006 and maps/storyline from 2006, The Project-Beta team present a modification to Portal that allows players to play Portal 1 as it was in Late 2006, using a developer build from Valve to piece together the storyline, present Portal: Project-Beta.",
+            "screenshots": [],
+            "links": [{ "label": "ModDB", "url": "https://www.moddb.com/mods/portal-project-beta1" }]
+        },
+        "portal-project-beta-plus": {
+            "title": "Portal: Project-Beta+",
+            "creator": "Bonnie Anderson",
+            "releaseDate": "TBA",
+            "shortDescription": "Aims to more accurately recreate the look and feel of February 2007",
+            "capsule": "img/logos/pbplus.webp",
+            "description": "Project-Beta: Plus aims to more accurately recreate the look and feel of the real beta build of Portal from February 2007.",
+            "screenshots": [],
+            "links": [{ "label": "ModDB", "url": "https://www.moddb.com/mods/project-beta-plus" }]
+        },
+        "portal-prospekt": {
+            "title": "Portal: Prospekt",
+            "creator": "LillyXen",
+            "releaseDate": "2025-06-03",
+            "shortDescription": "A re-imagining of Portal with the early beta Nova Prospekt aesthetic.",
+            "capsule": "img/logos/portal_prospekt.webp",
+            "description": "A re-imagining of Portal with the early beta Nova Prospekt aesthetic.",
+            "screenshots": [
+                "img/screenshots/prospekt/1.jpg",
+                "img/screenshots/prospekt/2.jpg",
+                "img/screenshots/prospekt/3.jpg",
+                "img/screenshots/prospekt/4.jpg",
+                "img/screenshots/prospekt/5.jpg"
+            ],
+            "links": [{ "label": "ModDB", "url": "https://www.moddb.com/mods/portal-prospekt" }]
+        },
+        "portal-quanta": {
+            "title": "Quanta",
+            "creator": "Wolfcl0ck",
+            "releaseDate": "TBA",
+            "shortDescription": "Recreation of the 2005 Nova Prospekt era.",
+            "capsule": "img/logos/quanta.webp",
+            "description": "",
+            "screenshots": [
+                "img/screenshots/quanta/intro_lvl3a0000.jpg",
+                "img/screenshots/quanta/intro_lvl5a0001.jpg",
+                "img/screenshots/quanta/lab_lvl10006.jpg",
+                "img/screenshots/quanta/lab_lvl20004.jpg",
+                "img/screenshots/quanta/lab_lvl3a0008.jpg"
+            ],
+            "links": [{ "label": "ModDB", "url": "https://www.moddb.com/mods/quanta" }]
+        },
+        "portal-novus-initium": {
+            "title": "Portal: Novus-Initium",
+            "creator": "CerealCore",
+            "releaseDate": "2026-12-11",
+            "shortDescription": "A Portal Recreation of the mid-2006 development stage.",
+            "capsule": "img/logos/novusinitium.webp",
+            "description": "A Portal Recreation of the mid-2006 development stage.",
+            "screenshots": [
+                "img/screenshots/novusinitium/1.jpg",
+                "img/screenshots/novusinitium/2.jpg",
+                "img/screenshots/novusinitium/3.jpg",
+                "img/screenshots/novusinitium/4.jpg",
+                "img/screenshots/novusinitium/5.jpg",
+                "img/screenshots/novusinitium/6.jpg",
+                "img/screenshots/novusinitium/7.jpg",
+                "img/screenshots/novusinitium/8.jpg"
+            ],
+            "links": [{ "label": "ModDB", "url": "https://www.moddb.com/mods/portal-novusinitium" }]
+        },
+        "portal-caverns": {
+            "title": "Portal: Caverns",
+            "creator": "caprah",
+            "releaseDate": "TBA",
+            "shortDescription": "Recreation of the 2005 early caverns development stage.",
+            "capsule": "img/logos/caverns.webp",
+            "description": "",
+            "screenshots": ["img/screenshots/caverns/Screenshot_2026-11-09_224614.webp"],
+            "links": [{ "label": "Discord", "url": "https://discord.com/channels/809092700003500084/1569574137842770040/1569574137842770040" }]
+        },
+        "portal2-project2009": {
+            "title": "Portal 2: Project 2009",
+            "creator": "Incrue",
+            "releaseDate": "2026-08-23",
+            "shortDescription": "Recreation of Portal 2 2009 CoreHub beta",
+            "capsule": "img/logos/p2p2009.webp",
+            "description": "Experience an accuracy focused nearly 1:1 recreation of Portal 2's early 2009 CoreHub story. This 2 hour long digital experience features Mel, the cut GLaDOS hub, new personality spheres and dozens of previously unseen areas.",
+            "screenshots": ["img/screenshots/p2009/sc2.jpg","img/screenshots/p2009/sc8.jpg","img/screenshots/p2009/sc10.jpg"],
+            "links": [{ "label": "Incrue", "url": "https://incrue.net/p2009/" }]
+        }
+    }
+}

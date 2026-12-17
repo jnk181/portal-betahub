@@ -1,0 +1,13 @@
+gamelisting.html?list=portal1betamods -> Lists all mods/games under "portal1betamods" category defined in some JSON file with all of them having unique ids
+appgame.html?id={id} => Views a page of some mod/game with its unique distinct id, only photos can be shown here, not videos
+
+For starters, let's start with:
+portal1betamods:
+- Portal: Project-Beta
+- Portal: Project-Beta+
+- Portal: Prospekt
+- Portal: Quanta
+- Portal: Novus-Initium
+- Portal: Caverns
+
+Do not include images, if an image is missing, show 
