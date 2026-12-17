@@ -14,6 +14,7 @@
         "portal2betamods": {
             "title": "Portal 2 Beta mods",
             "items": [
+                "portal2-project2008",
                 "portal2-project2009"
             ]
         }
@@ -99,6 +100,22 @@
             "description": "",
             "screenshots": ["img/screenshots/caverns/Screenshot_2026-11-09_224614.webp"],
             "links": [{ "label": "Discord", "url": "https://discord.com/channels/809092700003500084/1569574137842770040/1569574137842770040" }]
+        },
+        "portal2-project2008": {
+            "title": "Portal 2: Project 2008",
+            "creator": "Incrue",
+            "releaseDate": "2026-11-22",
+            "shortDescription": "Recreation of Portal 2 2008 F-STOP beta",
+            "capsule": "img/logos/p2008.jpg",
+            "description": "Project 2008 is a F-Stop Megabuild based on ASW created by combining and fixing up all of the leaks together alongside additional content and enhancements, as well as a base for mappers to make custom F-Stop maps.",
+            "screenshots": [
+                "img/screenshots/p2008/20261031201028_1.webp",
+                "img/screenshots/p2008/aperture_f9m0Cy45uO.webp",
+                "img/screenshots/p2008/aperture_jdSEIfEgYl.webp",
+                "img/screenshots/p2008/aperture_k2tnw5s33k.webp",
+                "img/screenshots/p2008/aperture_TWgApKbpys.webp"
+            ],
+            "links": [{ "label": "Incrue", "url": "https://incrue.net/p2008/" }]
         },
         "portal2-project2009": {
             "title": "Portal 2: Project 2009",
