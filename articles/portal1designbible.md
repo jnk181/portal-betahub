@@ -1,4 +1,4 @@
-This document compiles what is known about Portal 1's development from several sources.
+This document compiles what is known about Portal 1's development from several sources. Media included will be derived from official or leaked sources or 3rd party sources that showcase official or leaked material.
 
 ## Development eras
 
