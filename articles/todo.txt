@@ -1,0 +1,1 @@
+Define a citations array for markdown files and make use of it with [citation(2)] which will pick up the 2nd citation from the array. Array is indexed from 1 onwards, not 0.
