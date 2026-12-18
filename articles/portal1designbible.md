@@ -1,4 +1,4 @@
-This document compiles what is known about Portal 1's development from several sources. Media included will be derived from official or leaked sources or 3rd party sources that showcase official or leaked material.
+This document compiles what is known about Portal 1's development from several sources. Media included will be derived from official or leaked sources or 3rd party sources that showcase official or leaked material and not fan-made remakes of development content.
 
 ## Development eras
 
@@ -6,21 +6,21 @@ This document compiles what is known about Portal 1's development from several s
 
 <img src="articles/img/rm1.jpg" height="300">
 
-Nuclear Monkey Software got in contact with Valve on 2005-01-20, showed the game to Valve at their offices on 2005-04-12, and began working at the company on 2005-07-07. Erik Wolpaw and Chet Faliszek joined Valve around 2004-11-30.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}] At the beginning Portal was simply Narbacular Drop made in Source Engine. The team designed Chamber 00 (The relaxation vault) in their second meeting, and it stayed completely unchanged until the retail release.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951}]
+Nuclear Monkey Software got in contact with Valve on 2005-01-20, showed the game to Valve at their offices on 2005-04-12, and began working at the company on 2005-07-07. Erik Wolpaw and Chet Faliszek joined Valve around 2004-11-30.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}] At the beginning Portal was simply Narbacular Drop made in Source Engine. The team designed Chamber 00 (The relaxation vault) in their second meeting, and it stayed completely unchanged until the retail release.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}]
 
 ### 2005-07 Caverns era
 
 <img src="articles/img/caverns_rm7.jpg" height="300">
 
-The earliest design was a huge 3D maze on an alien planet that the player navigated after escaping the facility, which at that point was only the tutorial levels. Facility levels were named `lab_level` to tell them apart from `cavern_level`. The caverns were high speed tests with extreme environmental hazards, time pressure and manhacks. At one point the team brainstormed crossing a gap by filling it with dead rollermines and manhacks. There was no Half-Life tie-in planned in this era, and the aliens were an original race. This was scrapped very early in the development at around September 2005.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951}]
+The earliest design was a huge 3D maze on an alien planet that the player navigated after escaping the facility, which at that point was only the tutorial levels. Facility levels were named `lab_level` to tell them apart from `cavern_level`. The caverns were high speed tests with extreme environmental hazards, time pressure and manhacks. At one point the team brainstormed crossing a gap by filling it with dead rollermines and manhacks. There was no Half-Life tie-in planned in this era, and the aliens were an original race. This was scrapped very early in the development at around September 2005.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}]
 
-The Caverns are also listed as cut content: ten post-tutorial levels in underground caverns that never got past the early design document.[citation={Wolfcl0ck, 2024-07-29, https://discord.com/channels/809092700003500084/906630729532837980/1267529972365660365}] The Alien World and Caverns were real, but another account says the team moved the game into the Half-Life universe within a day of starting development.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}] This conflicts with the account of a caverns era that lasted until about September 2005.
+The game was to feature ten post-tutorial levels in underground caverns that never got past the early design document.[citation={Wolfcl0ck, 2024-07-29, https://discord.com/channels/809092700003500084/906630729532837980/1267529972365660365 <a href="img/screenshots/discordmessages/1267529972365660365.webp">(screenshot)</a>}] 
 
 #### Planned Portal Gun upgrades (Portal Packs)
 
-The button-like things on the big pedestal portal gun model are chips, which are missing from the model in the files. This is the dual portal chip.[citation={Wonderland War, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014062984349368340}] One community guess is that the gun would originally have been upgraded by taking the chip out of the pedestal gun and putting it in your own. This is speculation and is not confirmed.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951}]
+The button-like things on the big pedestal portal gun model are chips, which are missing from the model in the files. This is the dual portal chip.[citation={Wonderland War, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014062984349368340 <a href="img/screenshots/discordmessages/1014062984349368340_01.webp">(screenshot)</a>}] One community guess is that the gun would originally have been upgraded by taking the chip out of the pedestal gun and putting it in your own. This is speculation and is not confirmed.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}]
 
-The both-portals upgrade was originally called the "portal pack" and was one of 6 planned upgrade chips for the portal gun. The team realized early that the planned game was far too large and had too many test elements, so they trimmed it to just the tutorial levels and the tutorial power-up, then extended that out into a full game. The planned chips were:[citation={squeen, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014074171355037706}]
+The both-portals upgrade was originally called the "portal pack" and was one of 6 planned upgrade chips for the portal gun. The team realized early that the planned game was far too large and had too many test elements, so they trimmed it to just the tutorial levels and the tutorial power-up, then extended that out into a full game. The planned chips were:[citation={squeen, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014074171355037706 <a href="img/screenshots/discordmessages/1014074171355037706.webp">(screenshot)</a>}]
 
 - **Dual portal**
 - **Suck-blow**, which later became the pneumatic diversity vent and was then cut again
@@ -29,53 +29,60 @@ The both-portals upgrade was originally called the "portal pack" and was one of 
 - **Pocket dimension**, a cross-level storage dimension that worked like a physical inventory
 - **Portal through portal**
 
-The team also tested HL2's physics NPCs, including rollermines. Early ideas also included turning the turtle into a rover that "sciences it up", and the team went through many ideas for backstories.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951}] Whether the liquid portals date from this period is unanswered.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951}] The map study lists `liquidportal_test` (2006-10-23), which tests the unused `func_liquidportal` entity.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
+The team also tested HL2's physics NPCs, including rollermines. Early ideas also included turning the turtle into a rover that "sciences it up", and the team went through many ideas for backstories.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}] Whether the liquid portals date from this period is unanswered.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}] The map study lists `liquidportal_test` (2006-10-23), which tests the unused `func_liquidportal` entity.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
+
+#### Transition to the next dev stage
+The team moved the game into the Half-Life universe within a day of starting development.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
 
 ### 2005-09 - 2006-05-17 = Nova Prospekt era 
 
-When the team started at Valve in July 2005 they were told to build a tech demo around Narbacular Drop's core mechanic within 6 months and release it on Steam. Portal was planned to be a Lost Coast style game: a non-canon product set in the Half-Life universe to show off new technology. Several people from Half-Life 2's development, including Randy Lundeen, helped the team capture the look of Half-Life and the Combine architecture.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
+When the team started at Valve in July 2005 they were told to build a tech demo around Narbacular Drop's core mechanic within 6 months and release it on Steam. Portal was planned to be a Lost Coast style game: a non-canon product set in the Half-Life universe to show off new technology. Several people from Half-Life 2's development, including Randy Lundeen, helped the team capture the look of Half-Life and the Combine architecture.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
 
-In November 2005 Valve leadership liked what they saw and gave the team another 6 months. Portal had no deeper narrative until then. Erik Wolpaw joined the team at this point and created the concept of GLaDOS.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
+In November 2005 Valve leadership liked what they saw and gave the team another 6 months. Portal had no deeper narrative until then. Erik Wolpaw joined the team at this point and created the concept of GLaDOS.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
 
 Security camera models were taken from Counter-Strike: Source.
 
 The Prospekt era ran from August 2005 up to May 2006, nine months of development, and possibly started earlier, since `zoo_testarea` (2005-08-23) already references several different maps. `lab_lvl3a.vmf` has a modify date of 2006-05-17.
 
 #### Escape squence development
-In March 2006 Portal was added to the Black Box, later renamed the Orange Box. Valve then gave the team a whole extra year, turning the game from a tech demo into a full product. The Escape Sequence began development at this time.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}] Valve mostly did not know what the Portal team was doing, since the team sat a whole floor away from everyone else. Most of the company first saw the game during QA testing before the Orange Box release.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
+In March 2006 Portal was added to the Black Box, later renamed the Orange Box. Valve then gave the team a whole extra year, turning the game from a tech demo into a full product. The Escape Sequence began development at this time.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}] Valve mostly did not know what the Portal team was doing, since the team sat a whole floor away from everyone else. Most of the company first saw the game during QA testing before the Orange Box release.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
 
 #### Campaign
-##### lab_lvl3a
-`lab_lvl3a` is the old escape level from the Nova Prospekt era in which the player has to restore auxiliary power to the facility to unlock the exit doors. It was last edited on 2006-05-17. The map has visgroups containing snippets of 2005 versions of `testchmb_a_00` (visgroup `intro_lvl1`), `testchmb_a_08` (`intro_lvl7`) and `testchmb_a_14` (`lab_lvl4`). The `lab_lvl4` visgroup matches the starting area of test chamber 14 in the Barcelona demo, where the exit was right in front of the entrance. A level transition at the very start goes to a map called `lab_lvl3`.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
-
-Chet Faliszek did not work on Portal beyond writing dialogue for `lab_lvl3a`.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}] The idea of seeing previous test chambers through observation rooms was borrowed from this map and was used in the escape sequence of `testchmb_a_15`.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
-
-<img src="articles/img/lab_lvl3a_ceiling.png" height="200" alt="Screenshot of the cut-up ceiling in the lab_lvl3a office area">
-
-The map starts with the lights off and the player turning them on. The office area originally used ceiling lights and ceiling tiles, which is shown by the clipping tool remnants in the ceiling.[citation={Wolfcl0ck, 2025-02-20, https://discord.com/channels/809092700003500084/906630729532837980/1341962302307696701}]
-
-#### Map listing
-Each 2005-era map name with the evidence for which final map it became. The evidence lists entity names in the 2006 and 2007 maps that still carry the old name.
+##### Map listing
+Each known Nova Prospekt-era map name with the evidence for which final map it became. The evidence is shown by entity names in the 2006 and 2007 maps and VMFs that still carry the old entity names refering to the previous map name.[citation={Wolfcl0ck,2021,11-09,https://discord.com/channels/809092700003500084/809093404926672951/907536687838658600 <a href="img/screenshots/discordmessages/907536687838658600.webp">(screenshot)</a>}]
 
 | Map | Description |
 |---|---|
-| `intro_lvl1` | The introduction to the game during the Nova Prospekt Era |
-| `intro_lvl2` | Test Chamber 2 from the Nova Prospekt Era |
-| `intro_lvl3` | Test Chamber 4 from the Nova Prospekt Era |
-| `intro_lvl4` | Test Chamber 6 from the Nova Prospekt Era |
-| `intro_lvl5` | Test Chamber 8 from the Nova Prospekt Era |
-| `intro_lvl6` | Test Chamber 11 from the Nova Prospekt Era |
-| `intro_lvl7` | Test Chamber 13 from the Nova Prospekt Era |
-| `intro_lvl7a` | Test Chamber 14 from the Nova Prospekt Era |
-| `intro_lvl7b` | Test Chamber 15 from the Nova Prospekt Era |
+| `intro_lvl1` | Test Chamber 00 from the Nova Prospekt Era |
+| `intro_lvl2` | Test Chamber 02 |
+| `intro_lvl2a` | Test Chamber 03 |
+| `intro_lvl3` | Test Chamber 04 |
+| `intro_lvl4` | Test Chamber 06 |
+| `intro_lvl5` | Test Chamber 08 |
+| `intro_lvl5a` | Test Chamber 10 |
+| `intro_lvl6` | Test Chamber 11 |
+| `intro_lvl7` | Test Chamber 13 |
+| `intro_lvl7a` | Test Chamber 14 |
+| `intro_lvl7b` | Test Chamber 15 |
 | `lab_lvl1` | Cage o' Balls |
-| `lab_lvl2` | Test Chamber 19 from the Nova Prospekt Era |
-| `lab_lvl3` | Test Chamber 16 from the Nova Prospekt Era |
-| `lab_lvl3a` | No current comparison <br>The concept of seeing previous test chambers through the observation rooms <br>was most likely borrowed from here. <br><br>that concpet was used during the escape sequence of testchmb_a_15 |
-| `lab_lvl4` | Test Chamber 18 from the Nova Prospekt Era |
-| `lab_lvl4a` | escape_00 from the Nova Prospekt Era |
-| `lab_lvl5` | Test Chamber 17 from the Nova Prospekt Era|
-| `lab_lvl6` | **Possibly** escape_01 from the Nova Prospekt Era |
+| `lab_lvl2` | Test Chamber 19 |
+| `lab_lvl3` | Test Chamber 16 |
+| `lab_lvl3a` | Scrapped in later dev stages |
+| `lab_lvl4` | Test Chamber 18 |
+| `lab_lvl4a` | escape_00 |
+| `lab_lvl5` | Test Chamber 17|
+| `lab_lvl6` | **Possibly** escape_01 |
+##### intro_lvl5
+Bay Raitt suggested having the corpses of prior test subjects in Portal, and is directly responsible for the floating corpse in `zoo_testarea`.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
+
+##### lab_lvl3a
+`lab_lvl3a` is the old escape level from the Nova Prospekt era in which the player has to restore auxiliary power to the facility to unlock the exit doors. It was last edited on 2006-05-17. The map has visgroups containing snippets of 2005 versions of `testchmb_a_00` (visgroup `intro_lvl1`), `testchmb_a_08` (`intro_lvl7`) and `testchmb_a_14` (`lab_lvl4`). The `lab_lvl4` visgroup matches the starting area of test chamber 14 in the Barcelona demo, where the exit was right in front of the entrance. A level transition at the very start goes to a map called `lab_lvl3`.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}] The concept of seeing previous test chambers through the observation rooms was most likely borrowed from here and was reused during the escape sequence of testchmb_a_15 in later iterations.
+
+Chet Faliszek did not work on Portal beyond writing dialogue for `lab_lvl3a`.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}] The idea of seeing previous test chambers through observation rooms was borrowed from this map and was used in the escape sequence of `testchmb_a_15`.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
+
+<img src="articles/img/lab_lvl3a_ceiling.png" height="200" alt="Screenshot of the cut-up ceiling in the lab_lvl3a office area">
+
+The map starts with the lights off and the player turning them on. The office area originally used ceiling lights and ceiling tiles, which is shown by the clipping tool remnants in the ceiling.[citation={Wolfcl0ck, 2025-02-20, https://discord.com/channels/809092700003500084/906630729532837980/1341962302307696701 <a href="img/screenshots/discordmessages/1341962302307696701.webp">(screenshot)</a>}]
 
 ### 2006-05-17 - 2006-07 = Transitional era
 <img src="articles/img/portalgun_early.jpg" height="300">
@@ -127,7 +134,7 @@ At around this time, the laser turrets were replaced with rocket turrets.
 According to entity names in the steaming refuse visgroup, earlier iterations of it used laser turrets.
 While plausible, it is not known if the James Bond Laser boss battle and steaming refuse co-existed.
 
-The Xen ending did not last long, but the SFM team at Valve, headed by Bay Raitt, latched onto it and tried to persuade the Portal team to let them make an action-packed sequence of Chell escaping into Xen. This was still being discussed while the final idea (GLaDOS singing) was being considered, so even in 2007 there was a small chance the game could have ended in Xen. Bay Raitt took Erik Wolpaw to dinner at a seafood restaurant called Crab Cracker to try to talk him into the Xen sequence instead of "Still Alive".[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
+The Xen ending did not last long, but the SFM team at Valve, headed by Bay Raitt, latched onto it and tried to persuade the Portal team to let them make an action-packed sequence of Chell escaping into Xen. This was still being discussed while the final idea (GLaDOS singing) was being considered, so even in 2007 there was a small chance the game could have ended in Xen. Bay Raitt took Erik Wolpaw to dinner at a seafood restaurant called Crab Cracker to try to talk him into the Xen sequence instead of "Still Alive".[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
 
 ### 2006-09 = XO6
 <img src="articles/img/x06_01.jpg" height="300">
@@ -136,7 +143,7 @@ The X06 era is a Portal development stage named after the Xbox 2006 showcase tha
 It introduced swirl portals, replacing vine/fire portals. Open/close swirl animations were blue for both portals and portals lacked particle effects.
 Bright orange line wirings were replaced with orange antlines that didn't change color.
 
-### 2006-12 = Leaked Era
+### 2006-12 = 1st Leaked Era
 <img src="articles/img/200612-01.jpg" height="300">
 
 The December 2006 era is a Portal development stage known from a full copy of game files from December 2006, lasting until around March 2007, which introduced particle systems and plasma-style fizzlers.
@@ -147,7 +154,7 @@ The Game Informer era is a Portal development stage showcased in Game Informer v
 ### 2007-03 = GDC
 The GDC era is a Portal development stage showcased at GDC 2007—running from early March 2007 to late June or early July 2007—that introduced finalized portal models and textures alongside swirl-portal particles. It also featured scratched metal walls, a left hand on the portal gun view model with patched holes, and small final camera models with ambient occlusion bakes.
 
-It is thought that the ending in this era shifted from the GLaDOS rollermine pillbox and featured the Aperture offices, and the player would open a door to an Antlion that would jumpscare them, then the screen would fade to black with “End of playtest” on screen. [citation={Bonnie Anderson, 2026-10-31, https://discord.com/channels/809092700003500084/1558308218462277753/1565876739349946478}]
+It is thought that the ending in this era shifted from the GLaDOS rollermine pillbox and featured the Aperture offices, and the player would open a door to an Antlion that would jumpscare them, then the screen would fade to black with “End of playtest” on screen. [citation={Bonnie Anderson, 2026-10-31, https://discord.com/channels/809092700003500084/1558308218462277753/1565876739349946478 <a href="img/screenshots/discordmessages/1565876739349946478.webp">(screenshot)</a>}]
 
 ### 2007-07 = E3
 <img src="articles/img/2007e3.jpg" height="300">
@@ -162,18 +169,18 @@ The main menu background still featured the male player model sleeping on the be
 The Pre-Retail era is the final Portal development stage, running from August to October 2007, with minor tweaks such as changing selfillum parts of props such as the bed and buttons through a deeper blue to their final lighter blue and updating the crosshair from Half-Life 2's QuickInfo style to the swirl Portal-representing one. Late changes also shifted the top portal gun glow when firing a blue portal from lighter teal to the final deeper blue.
 
 ## Map name lineage
-Now that the Escape Sequence has a defined start date, the likely naming history of Portal's maps can be traced:[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
+Now that the Escape Sequence has a defined start date, the likely naming history of Portal's maps can be traced:[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
 
 1. `rmX` (July 2005)
 2. `lvlX` (unknown, probably once `rm7a` and `rm7b` existed)
 3. `intro_lvlX` / `lab_lvlX` (March 2006)
 4. `testchmb_a_XX` (June 2006)
 
-The name `testchmb_a_12` was held for `lab_lvl1`.[citation={Wolfcl0ck, 2024-07-29, https://discord.com/channels/809092700003500084/906630729532837980/1267529972365660365}] The map study below shows that no `testchmb_a_12` exists in any of the listed builds, and its `_advanced` and `_hard` variants are also missing.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}] The `liquidportal_test` map also suggests that map 05 was called `lvl5` in 2005, based on how `lab_lvl3a`'s visgroups are named.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
+The name `testchmb_a_12` was held for `lab_lvl1`.[citation={Wolfcl0ck, 2024-07-29, https://discord.com/channels/809092700003500084/906630729532837980/1267529972365660365 <a href="img/screenshots/discordmessages/1267529972365660365.webp">(screenshot)</a>}] The map study below shows that no `testchmb_a_12` exists in any of the listed builds, and its `_advanced` and `_hard` variants are also missing.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}] The `liquidportal_test` map also suggests that map 05 was called `lvl5` in 2005, based on how `lab_lvl3a`'s visgroups are named.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}]
 
 ## Cut content
 
-Everything cut from Portal 1, with the evidence given for each item:[citation={Wolfcl0ck, 2024-07-29, https://discord.com/channels/809092700003500084/906630729532837980/1267529972365660365; per-item evidence given in the list: testchmb_a_12 (Tyler, Jeep, Squeen); antlions, third-person death cam, Portal Packs, control room, robots and caves (squeen); mobile turrets (Karen Prell)}]
+Everything cut from Portal 1, with the evidence given for each item:[citation={Wolfcl0ck, 2024-07-29, https://discord.com/channels/809092700003500084/906630729532837980/1267529972365660365 <a href="img/screenshots/discordmessages/1267529972365660365.webp">(screenshot)</a>}]
 
 - `testchmb_a_12`: the name was held for `lab_lvl1`.
 - Laser turrets: became rocket turrets because laser turrets did not work well (developer commentary, GDC).
@@ -198,10 +205,8 @@ Everything cut from Portal 1, with the evidence given for each item:[citation={W
 
 ## Design documents
 
-The Portal design document will not be posted in full; anyone who wants it should ask Scott K, Jeep Barnett or Kim Swift. Valve has reportedly made design documents for a few games, but it is case by case, and depending on the size of a project people sometimes just do not make one.[citation={Wolfcl0ck, 2024-07-30, https://discord.com/channels/809092700003500084/906630729532837980/1267857374618583050}] The Portal team never finished their GDD, and it was all sketched out on a whiteboard.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951}]
+The game design document for Portal exists. Valve has made game design documents for a few games.[citation={Wolfcl0ck, 2024-07-30, https://discord.com/channels/809092700003500084/906630729532837980/1267857374618583050 <a href="img/screenshots/discordmessages/1267857374618583050.webp">(screenshot)</a>}] The Portal team never finished their GDD, and it was all sketched out on a whiteboard, thus it only contains ideas conceived in very early parts of the development.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}]
 
 ## Other facts
-
-- Bay Raitt suggested having the corpses of prior test subjects in Portal, and is directly responsible for the floating corpse in `zoo_testarea`.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
-- The 2006 Wikipedia page for Portal said that Doug Lombardi had apparently said the Portal protagonist would appear in a future Half-Life game, with no source given. The source is a 2006-08-28 article titled "Old Man Murray gives Portal its voice".[citation={ossilia, 2022-05-03, https://discord.com/channels/809092700003500084/809097414287687680/971002884718202910, which links to https://finance.yahoo.com/news/2006-08-28-old-man-murray-gives-portal-its-voice.html}]
-- The Kim Swift and Erik Wolpaw interviews held by Game Dev Club are the basis for the Prospekt era and Xen ending details above.[citation={Ossilia, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664}]
+- The 2006 Wikipedia page for Portal said that Doug Lombardi had apparently said the Portal protagonist would appear in a future Half-Life game, with no source given. The source is a 2006-08-28 article titled "Old Man Murray gives Portal its voice".[citation={ossilia, 2022-05-03, https://discord.com/channels/809092700003500084/809097414287687680/971002884718202910 <a href="img/screenshots/discordmessages/971002884718202910.webp">(screenshot)</a>, which links to https://finance.yahoo.com/news/2006-08-28-old-man-murray-gives-portal-its-voice.html}]
+- The Kim Swift and Erik Wolpaw interviews held by Game Dev Club are the basis for the Prospekt era and Xen ending details above.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
