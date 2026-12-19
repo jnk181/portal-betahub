@@ -37,7 +37,7 @@ function buildShowcases(root) {
 }
 
 async function load() {
-    const list = await (await fetch('articles/articles.json')).json();
+    const list = await (await fetch('articles/articles.json', { cache: 'no-cache' })).json();
     const entry = list[key];
     if (!entry) {
         content.textContent = 'Article not found.';
@@ -46,7 +46,10 @@ async function load() {
     document.title = entry.title + ' - Portal: BetaHub';
     document.getElementById('article-title').textContent = entry.title;
 
-    let md = await (await fetch(entry.file)).text();
+    let md = await (await fetch(entry.file, { cache: 'no-cache' })).text();
+
+    md = md.replace(/^\[audio=\{(.+?)\}\][ \t]*$/gm, (match, path) =>
+        `\n<div class="audio-player" data-src="${path.replace(/"/g, '&quot;')}"></div>\n`);
 
     const refs = [];
     const uses = [];
@@ -70,6 +73,7 @@ async function load() {
     }
     content.innerHTML = html;
     buildShowcases(content);
+    hydrateAudioPlayers(content);
 
     const toc = document.getElementById('toc');
     let items = '';

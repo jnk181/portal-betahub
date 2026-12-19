@@ -55,7 +55,7 @@ The early design included six planned ability chips for the portal gun. The dual
 - **Pocket dimension:** a separate dimension used as cross-level storage, functioning as a physical inventory.
 - **Portal through portal:** allowed portals to be placed or used through other portals.
 
-The large pedestal-mounted portal gun model has button-like components identified as chips; the dual-portal chip is associated with this model. One proposed explanation is that the player would remove a chip from the pedestal gun and install it in their own weapon, but this upgrade method remains speculative.[citation={Wonderland War, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014062984349368340 <a href="img/screenshots/discordmessages/1014062984349368340_01.webp">(screenshot)</a>}] The six-chip list and the account of the planned upgrades are documented separately.[citation={squeen, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014074171355037706 <a href="img/screenshots/discordmessages/1014074171355037706.webp">(screenshot)</a>}]
+The large pedestal-mounted portal gun model has button-like components identified as chips; the dual-portal chip is associated with this model. One proposed explanation is that the player would remove a chip from the pedestal gun and install it in their own weapon.[citation={Wonderland War, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014062984349368340 <a href="img/screenshots/discordmessages/1014062984349368340_01.webp">(screenshot)</a>}] The six-chip list and the account of the planned upgrades are documented separately.[citation={squeen, 2022-08-30, https://discord.com/channels/809092700003500084/906630729532837980/1014074171355037706 <a href="img/screenshots/discordmessages/1014074171355037706.webp">(screenshot)</a>}]
 
 Other early experiments included testing Half-Life 2 physics NPCs such as rollermines, considering a rover-like role for the turtle, and exploring different backstory ideas. Whether liquid portals date from this period is unknown.[citation={squeen, 2022-08-30 (messages screenshotted and reposted 2024-07-11), https://discord.com/channels/809092700003500084/906630729532837980/1260828188678819951 <a href="img/screenshots/discordmessages/1260828188678819951_01.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_02.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_03.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_04.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_05.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_06.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_07.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_08.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_09.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_10.webp">(screenshot)</a> <a href="img/screenshots/discordmessages/1260828188678819951_11.webp">(screenshot)</a>}]
 
@@ -86,38 +86,59 @@ In March 2006 Portal was added to the Black Box, later renamed the Orange Box. V
 
 #### Campaign
 ##### Map listing
-Each known Nova Prospekt-era map name with the evidence for which final map it became. The evidence is shown by entity names in the 2006 and 2007 maps and VMFs that still carry the old entity names refering to the previous map name.[citation={Wolfcl0ck,2021,11-09,https://discord.com/channels/809092700003500084/809093404926672951/907536687838658600 <a href="img/screenshots/discordmessages/907536687838658600.webp">(screenshot)</a>}]
+Old entity names found in the retail maps and 2006 VMF files provide evidence of the maps' previous names during the 2005 Nova Prospekt era. The following table compares these earlier map names and numbers with their corresponding retail maps. Some maps have multiple proposed or conflicting retail equivalents.
 
-The table below merges the earlier map listing with an old levels spreadsheet, which adds the old level number, notes, chapter number and the wall style of each map.[citation={Portal 1 old levels spreadsheet (info/Portal_1_old_levels_-_Sheet1.pdf), author, date and link not recorded}] Where the two disagree, both versions are kept in the row. The spreadsheet lists chapter numbers 1 to 8 against the maps `intro_lvl1`, `intro_lvl3`, `intro_lvl5`, `intro_lvl5a`, `intro_lvl6`, `intro_lvl7`, `intro_lvl7a` and `intro_lvl7b`, and the plaster wall style appears in the earliest maps while the later ones are industrial or Combine styled.[citation={Portal 1 old levels spreadsheet (info/Portal_1_old_levels_-_Sheet1.pdf), author, date and link not recorded}]
+| Map | Old lvl | Retail map |
+|---|---|---|
+| `intro_lvl1` | 1 | Test Chamber 00 |
+| `intro_lvl1a` | 1a | Test Chamber 01 |
+| `intro_lvl2` | 2 | Test Chamber 02 |
+| `intro_lvl2a` | | Test Chamber 03 |
+| `intro_lvl3` | 3 | Test Chamber 04 |
+| `intro_lvl3a` | 3a | Test Chamber 05 |
+| `intro_lvl4` | 4 | Test Chamber 06 |
+| `intro_lvl5` | 5 | Test Chamber 08 |
+| `intro_lvl5` | 5-a | Test Chamber 09 |
+| `intro_lvl5a` | 5a | Test Chamber 10 (part 2) |
+| `intro_lvl6` | 6 | Test Chamber 11 |
+| `intro_lvl7` | 7 | Test Chamber 13 |
+| `intro_lvl7a` | 7a | Test Chamber 14 |
+| `intro_lvl7b` | 7b | Test Chamber 15 (part 2 + scaffolds) |
+| `intro_lvl8` | 8 | Test Chamber 15 (part 1) |
+| `lab_lvl1` | lab1 | Cage o' Balls |
+| `lab_lvl2` | lab2 | Test Chamber 19 |
+| `lab_lvl3` | lab3 | Test Chamber 16 |
+| `lab_lvl3a` | lab3a | Scrapped in later development stages |
+| `lab_lvl4` | lab4 | Test Chamber 18 |
+| `lab_lvl4a` | lab4a | `escape_00` |
+| `lab_lvl5` | lab5 | Test Chamber 17 |
+| `lab_lvl6` | lab6 | Possibly `escape_01` |
 
-| Map | Old lvl | Retail chamber | Evidence | Notes | Chapter | Style (Nova Prospekt) |
-|---|---|---|---|---|---|---|
-| `intro_lvl1` | 1 | Test Chamber 00 | `lab_lvl3a`, entity names, chapter icon, screenshots | | 1 | Plaster walls |
-| `intro_lvl1a` | 1a | Test Chamber 01 | entity names, questionable | | | |
-| `intro_lvl2` | 2 | Test Chamber 02 | `zoo_testarea` | | | Plaster walls (entry), industrial (main) |
-| `intro_lvl2a` | | Test Chamber 03 | | Only in the earlier map listing, not in the old levels spreadsheet | | |
-| `intro_lvl3` | 3 | Test Chamber 04 | entity names, chapter icon | | 2 | Plaster walls |
-| `intro_lvl3a` | 3a | Test Chamber 05 | `zoo_testarea` | | | Industrial |
-| `intro_lvl4` | 4 | Test Chamber 06 | `zoo_testarea`, entity names | ball catcher, hallway | | Industrial |
-| `intro_lvl5` | 5 | Test Chamber 08 | `zoo_testarea`, chapter icon | floating body, goo | 3 | Industrial |
-| `intro_lvl5` | 5-a | Test Chamber 09 | entity names | probably the same map as lvl5 | | Plaster walls |
-| `intro_lvl5a` | 5a | Test Chamber 10 (part 2) | entity names | | 4 | Industrial / Combine |
-| `intro_lvl6` | 6 | Test Chamber 11 | `zoo_testarea`, `lab_lvl1` | scaffold, balls | 5 | Probably Combine |
-| `intro_lvl7` | 7 | Test Chamber 13 | `lab_lvl3a` | | 6 | Industrial (small rooms are plaster) |
-| `intro_lvl7a` | 7a | Test Chamber 14 | entity names | | 7 | |
-| `intro_lvl7b` | 7b | Test Chamber 15 (part 2 + scaffolds) | entity names | probably had stairs | 8 | Industrial |
-| `intro_lvl8` | 8 | Test Chamber 15 (part 1) | entity names | | | |
-| `lab_lvl1` | lab1 | Cage o' Balls in the earlier map listing, no retail equivalent in the old levels spreadsheet | n/a | likely skipped, or unfinished | | Dev textures |
-| `lab_lvl2` | lab2 | Test Chamber 19 | entity names | | | |
-| `lab_lvl3` | lab3 | Test Chamber 16 | entity names | | | Offices |
-| `lab_lvl3a` | lab3a | Scrapped in later dev stages | n/a | the map exists | | Offices |
-| `lab_lvl4` | lab4 | Test Chamber 18 | `lab_lvl3a`, entity names | | | Combine / industrial |
-| `lab_lvl4a` | lab4a | `escape_00` | entity names, and presence in the trailer | | | |
-| `lab_lvl5` | lab5 | Test Chamber 17 | entity names | | | |
-| `lab_lvl6` | lab6 | Possibly `escape_01` in the earlier map listing | known to exist judging by an autosave in `lab_lvl3` | likely to be long dead | | |
+##### intro_lvl1
+[audio={articles/sound/intro_lvl1_b2.wav}]
+[citation={squeen, 2022-08-15 (date taken from the files' modification dates), https://discord.com/channels/809092700003500084/1572702362693279774/1575609766804332674 (shared in a .zip file, the link to the original message was not recorded)}]
+
+As the dialogue suggests, the fizzlers in this era were "green bars arranged horizontally".
+
+##### intro_lvl4
+[audio={articles/sound/intro_lvl4_b1.wav}]
+[audio={articles/sound/Intro_lvl4_b2.wav}]
+[audio={articles/sound/Intro_lvl4_b3.wav}]
+[audio={articles/sound/Intro_lvl4_b4.wav}]
+[citation={squeen, 2022-08-15 (date taken from the files' modification dates), https://discord.com/channels/809092700003500084/1572702362693279774/1575609766804332674 (shared in a .zip file, the link to the original message was not recorded)}]
 
 ##### intro_lvl5
 The idea of including corpses of previous test subjects was part of Portal’s development. The floating corpse in `zoo_testarea` came from this concept.[citation={Kim Swift & Erik Wolpaw interviews held by Game Dev Club, 2026-02-05, https://discord.com/channels/809092700003500084/829012577970946110/1468811526558449664 <a href="img/screenshots/discordmessages/1468811526558449664.webp">(screenshot)</a>}]
+
+##### intro_lvl6
+[audio={articles/sound/intro_lvl6_a1.wav}]
+[audio={articles/sound/intro_lvl6_a2.wav}]
+[citation={squeen, 2022-08-15 (date taken from the files' modification dates), https://discord.com/channels/809092700003500084/1572702362693279774/1575609766804332674 (shared in a .zip file, the link to the original message was not recorded)}]
+
+##### lab_lvl2
+[audio={articles/sound/lab_lvl2_2.wav}]
+[audio={articles/sound/lab_lvl2_nag1.wav}]
+[citation={squeen, 2022-08-15 (date taken from the files' modification dates), https://discord.com/channels/809092700003500084/1572702362693279774/1575609766804332674 (shared in a .zip file, the link to the original message was not recorded)}]
 
 ##### lab_lvl3a
 `lab_lvl3a` is the old escape level from the Nova Prospekt era in which the player has to restore auxiliary power to the facility to unlock the exit doors. It was last edited on 2006-05-17. The map has visgroups containing snippets of 2005 versions of `testchmb_a_00` (visgroup `intro_lvl1`), `testchmb_a_08` (`intro_lvl7`) and `testchmb_a_14` (`lab_lvl4`). The `lab_lvl4` visgroup matches the starting area of test chamber 14 in the Barcelona demo, where the exit was right in front of the entrance. A level transition at the very start goes to a map called `lab_lvl3`.[citation={Portal beta map study spreadsheet (info/portal beta map study - Sheet1.csv), author, date and link not recorded}] The concept of seeing previous test chambers through the observation rooms was most likely borrowed from here and was reused during the escape sequence of testchmb_a_15 in later iterations.
@@ -127,6 +148,9 @@ Chet Faliszek did not work on Portal beyond writing dialogue for `lab_lvl3a`.[ci
 <img src="articles/img/lab_lvl3a_ceiling.png" height="200" alt="Screenshot of the cut-up ceiling in the lab_lvl3a office area">
 
 The map starts with the lights off and the player turning them on. The office area originally used ceiling lights and ceiling tiles, which is shown by the clipping tool remnants in the ceiling.[citation={Wolfcl0ck, 2025-02-20, https://discord.com/channels/809092700003500084/906630729532837980/1341962302307696701 <a href="img/screenshots/discordmessages/1341962302307696701.webp">(screenshot)</a>}]
+
+##### GLaDOS lab TTS lines
+Text-to-speech GLaDOS lines named after the `intro` and `lab` maps.[citation={squeen, 2022-08-15 (date taken from the files' modification dates), https://discord.com/channels/809092700003500084/1572702362693279774/1575609766804332674 (shared in a .zip file, the link to the original message was not recorded)}]
 
 ### 2006-05-17 - 2006-07 = Transitional era
 <img src="articles/img/portalgun_early.jpg" height="300">
@@ -148,6 +172,10 @@ There were plenty of Nova Prospekt era remnants such as the clock in the relaxat
 <img src="articles/img/trailer03.jpg" height="300">
 
 Portal trailer was released in 2006-07-18, the trailer vmf map sources for portalvideo_00 and portalvideo_01 were last modified On 2006-06-23.
+
+#### Campaign
+##### testchmb_a_00
+[audio={articles/sound/00_part1_entry-5-complete.mp3}]
 
 #### James Bond Laser Boss Fight
 <img src="articles/img/gdc2008-image--118.jpg" height="300">
