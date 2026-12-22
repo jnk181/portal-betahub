@@ -52,6 +52,13 @@ footer .sticker {
     height:56px;
 }
 
+footer span.text {
+    display:inline-block;
+    margin-top:5px;
+    color:gray;
+    font-size:12px;
+}
+
 .main {
     max-width: 700px;
     padding: 20px;
