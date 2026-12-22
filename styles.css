@@ -44,6 +44,14 @@ body {
     text-shadow:0 0 15px black, 0 0 15px black, 0 0 15px black;
 }
 
+footer {
+    text-align:center;
+}
+
+footer .sticker {
+    height:56px;
+}
+
 .main {
     max-width: 700px;
     padding: 20px;
